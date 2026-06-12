@@ -1,3 +1,5 @@
 {
-	"rootDirectory": "site"
+	"rootDirectory": "site",
+	"buildCommand": "npm run build",
+	"installCommand": "npm install"
 }
